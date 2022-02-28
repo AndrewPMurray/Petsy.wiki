@@ -13,8 +13,8 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| name        | varchar      |                       |
-| content     | text         |                       |
+| name        | varchar      | not null, unique      |
+| content     | text         | not null              |
 | userId      | integer      | not null, foreign key |
 
 # Reviews
@@ -22,9 +22,8 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | varchar   | not null              |
 | content     | text      |                       |
-| rating      | integer   |                       |
+| rating      | integer   | not null              |
 | userId      | integer   | not null, foreign key |
 | productId   | integer   | not null, foreign key |
 | createdAt   | date      | not null              |
