@@ -23,6 +23,8 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | varchar   | not null              |
+| content     | text      |                       |
+| rating      | integer   |                       |
 | userId      | integer   | not null, foreign key |
 | productId   | integer   | not null, foreign key |
 
