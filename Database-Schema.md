@@ -27,6 +27,8 @@
 | rating      | integer   |                       |
 | userId      | integer   | not null, foreign key |
 | productId   | integer   | not null, foreign key |
+| createdAt   | date      | not null              |
+| updatedAt   | date      | not null              |
 
 
 
