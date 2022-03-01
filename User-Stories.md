@@ -43,8 +43,7 @@
        - [ ] I can leave a review on a purchased product
 
  ## Cart 
-  * As a logged in user:
-       - [ ] I would like to be able to create, read, edit, and delete products from my cart
+  * As a logged in user, I would like to be able to create, read, edit, and delete products from my cart
 
 
  ## Reviews/Ratings
