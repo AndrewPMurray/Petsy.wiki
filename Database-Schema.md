@@ -60,4 +60,4 @@
 | image_url   | string    |                       |
 
 
-![db schema image](images/db-schema.png)
+![Petsy DB](https://user-images.githubusercontent.com/89945390/156268260-987604b9-bac8-42ee-b9c7-fae9a575e022.png)
