@@ -17,6 +17,7 @@
 | price       | float        | not null              |
 | details     | text         | not null              |
 | description | text         | not null              |
+| quantity    | integer      | not null              |
 | user_id     | integer      | not null, foreign key |
 | category_id | integer      | not null, foreign key |
 
