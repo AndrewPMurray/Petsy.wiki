@@ -20,13 +20,31 @@
 | quantity    | integer      | not null              |
 | user_id     | integer      | not null, foreign key |
 | category_id | integer      | not null, foreign key |
+| pet_type_id | integer      | not null, foreign key |
 
-# Categories
+# ProductTypes
 
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
 | title       | string       | not null, unique      |
+| image_url   | string       |                       |
+
+# Images
+
+| column name | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | not null, primary key |
+| product_id  | integer      | not null              |
+| url         | string       | not null              |
+
+# PetTypes
+
+| column name | data type    | details               |
+|-------------|--------------|-----------------------|
+| id          | integer      | not null, primary key |
+| name        | string       | not null, unique      |
+| icon        | string       |                       |
 
 # Reviews
 
@@ -39,7 +57,7 @@
 | product_id  | integer   | not null, foreign key |
 | created_at  | date      | not null              |
 | updated_at  | date      | not null              |
-
+| image_url   | string    |                       |
 
 
 ![db schema image](images/db-schema.png)
