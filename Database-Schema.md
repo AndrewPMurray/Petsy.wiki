@@ -1,3 +1,5 @@
+![Petsy DB](https://user-images.githubusercontent.com/89945390/156268803-afff9c4d-aef9-4717-9466-10fde994474a.png)
+
 # Users
 
 | column name     | data type | details               |
@@ -58,6 +60,3 @@
 | created_at  | date      | not null              |
 | updated_at  | date      | not null              |
 | image_url   | string    |                       |
-
-
-![Petsy DB](https://user-images.githubusercontent.com/89945390/156268803-afff9c4d-aef9-4717-9466-10fde994474a.png)
