@@ -9,7 +9,7 @@
 * Scroll to see featured products, alternating with additional featured categories
 * Footer at bottom
    * `<NavBar />`
-   * `<FeaturedProductTypes />
+   * `<FeaturedProductTypes />`
    * `<ProductNode />`
    * `<ProductsGrid />`
 
