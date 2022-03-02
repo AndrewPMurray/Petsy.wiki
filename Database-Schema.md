@@ -12,17 +12,22 @@
 
 # Products
 
-| column name | data type    | details               |
-|-------------|--------------|-----------------------|
-| id          | integer      | not null, primary key |
-| title       | string       | not null              |
-| price       | float        | not null              |
-| details     | text         | not null              |
-| description | text         | not null              |
-| quantity    | integer      | not null              |
-| user_id     | integer      | not null, foreign key |
-| category_id | integer      | not null, foreign key |
-| pet_type_id | integer      | not null, foreign key |
+| column name     | data type    | details               |
+|-----------------|--------------|-----------------------|
+| id              | integer      | not null, primary key |
+| title           | string       | not null              |
+| price           | float        | not null              |
+| details         | text         | not null              |
+| description     | text         | not null              |
+| quantity        | integer      | not null              |
+| user_id         | integer      | not null, foreign key |
+| product_type_id | integer      | not null, foreign key |
+| pet_type_id     | integer      | not null, foreign key |
+
+* `user_id` references `Users` table
+* `category_id` references `ProductTypes` table
+* `pet_type_id` references `PetTypes` table
+
 
 # ProductTypes
 
@@ -39,6 +44,8 @@
 | id          | integer      | not null, primary key |
 | product_id  | integer      | not null              |
 | url         | string       | not null              |
+
+* `product_id` references `Products` table
 
 # PetTypes
 
@@ -60,3 +67,6 @@
 | created_at  | date      | not null              |
 | updated_at  | date      | not null              |
 | image_url   | string    |                       |
+
+* `product_id` references `Products` table
+* `user_id` references `Users` table
