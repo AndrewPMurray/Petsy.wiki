@@ -41,3 +41,8 @@
 * View user's created listings
     * `<ProductsGrid />`
     * `<ProductNode />`
+* When user clicks product node, the product components are hidden and the edit product form is shown
+    * `<EditForm />`
+* When user clicks "add a listing" button, the product components are hidden and the create product form is shown
+    * `<CreateForm />`
+* After a user creates a new listing or edits and existing listing, the form is hidden and the product components are shown with the new/edited listing.
