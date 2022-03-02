@@ -2,16 +2,19 @@
 
 ### 1. Landing Page _'/'_ `<Landing />`
 * Navbar with search bar and header underneath
-* Featured Categories
-    * Circle image row
-    * Each image links to respective category
-
+    * `<NavBar />`
+    * Welcome Message Header
 * Scroll to see featured products, alternating with additional featured categories
+* Featured Categories
+    * `<ProductTypeGrid />`
+    * `<ProductTypeNode />`
+* Featured Categories
+    * `<ProductsGrid />`
+    * `<ProductNode />`
+* About Petsy
+    * `<About />`
 * Footer at bottom
-   * `<NavBar />`
-   * `<FeaturedProductTypes />`
-   * `<ProductNode />`
-   * `<ProductsGrid />`
+    * `<Footer />`
 
 ### 2. Product Page _'/products/:product_id'_ `<ProductPage />`
 * Photos gallery view
@@ -20,6 +23,9 @@
     * `<ProductInfo />`
 * Scroll down for reviews
     * `<Reviews />`
+* Below reviews, show more products from that shop
+    * `<ProductsGrid />`
+    * `<ProductNode />`
 
 ### 3. Pet Types _'/pets/:pet_id'
 * Filter by details on left column
@@ -33,7 +39,7 @@
 ### 4. Product Types _'/product_types/:product_type_id'
 * Filter by details on left column
     * `<Filter />`
-* Products filtered by pet type
+* Products filtered by pet type & product type
     * `<ProductsGrid />`
     * `<ProductNode />`
 
@@ -46,3 +52,11 @@
 * When user clicks "add a listing" button, the product components are hidden and the create product form is shown
     * `<CreateForm />`
 * After a user creates a new listing or edits and existing listing, the form is hidden and the product components are shown with the new/edited listing.
+
+### 6. Add to Cart
+* View cart and items in cart
+    * `<Cart />`
+* Clicking checkout will hide the cart component and show the checkout form to input shipping and payment details
+    * `<CheckoutForm />`
+* Clicking confirm/purchase will show order confirmation
+    * `<OrderConfirmation />`
