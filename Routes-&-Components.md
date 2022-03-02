@@ -25,7 +25,7 @@
 * Filter by details on left column
     * `<Filter />`
 * Product Type grid on top
-    * `<FeaturedProductTypes />
+    * `<FeaturedProductTypes />`
 * Products filtered by pet type
     * `<ProductsGrid />`
     * `<ProductNode />`
