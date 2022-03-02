@@ -1,31 +1,41 @@
 # Routes
 
 ### 1. Landing Page _'/'_ `<Landing />`
-* Welcome message
-* Large Photo
-* Search bar _(later implementation)_
-* _redirect '/haunts' here_
-* Scroll to see list of haunts
-   * `<Haunt List />`
+* Navbar with search bar and header underneath
+* Featured Categories
+    * Circle image row
+    * Each image links to respective category
 
-### 2. Haunt Page _'/haunts/hauntId'_ `<Haunt />`
-* Photos horizontal view
-    * `<HauntPhotos />`
-* Name and information on left column (transforms to mini sticky on scroll)
-    * `<HauntInfo />`
-        * `<HauntTitleBar />`
-        * `<HauntSummary />`
-* Price and date select right column (sticky)
-* Scroll down for Area, Essentials, Amenities sections
-    * _within `<HauntInfo />`_
-        * `<HauntFeatures />`
+* Scroll to see featured products, alternating with additional featured categories
+* Footer at bottom
+   * `<NavBar />`
+   * `<FeaturedProductTypes />
+   * `<ProductNode />`
+   * `<ProductsGrid />`
 
-### 3. User Trips _'/users/:userId/trips'_
-* User information on left column
-    * `<UserInfo />`
-* Number of trips
-    * Upcoming trips
-        * `<Trip />`
-    * Past trips
-        * `<Trip />`
-* Saves _(later implementation)_
+### 2. Product Page _'/products/:product_id'_ `<ProductPage />`
+* Photos gallery view
+    * `<ProductPhotos />`
+* Name and information on right column with price & add to cart button
+    * `<ProductInfo />`
+* Scroll down for reviews
+    * `<Reviews />`
+
+### 3. Pet Types _'/pets/:pet_id'
+* Filter by details on left column
+    * `<Filter />`
+* Product Type grid on top
+    * `<FeaturedProductTypes />
+* Products filtered by pet type
+    * `<ProductsGrid />`
+    * `<ProductNode />`
+
+### 4. Product Types _'/product_types/:product_type_id'
+* Filter by details on left column
+    * `<Filter />`
+* Products filtered by pet type
+    * `<ProductsGrid />`
+    * `<ProductNode />`
+
+### 5. Managed Listings _'/manage_listings'
+    * View user's created listings
