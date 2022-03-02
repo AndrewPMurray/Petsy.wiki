@@ -27,23 +27,23 @@
     * `<ProductsGrid />`
     * `<ProductNode />`
 
-### 3. Pet Types _'/pets/:pet_id'
+### 3. Pet Types _'/pets/:pet_id'_ `<PetType />`
 * Filter by details on left column
     * `<Filter />`
 * Product Type grid on top
-    * `<FeaturedProductTypes />`
+    * `<ProductTypeGrid />`
 * Products filtered by pet type
     * `<ProductsGrid />`
     * `<ProductNode />`
 
-### 4. Product Types _'/product_types/:product_type_id'
+### 4. Product Types _'/product_types/:product_type_id'_ `<ProductType />`
 * Filter by details on left column
     * `<Filter />`
 * Products filtered by pet type & product type
     * `<ProductsGrid />`
     * `<ProductNode />`
 
-### 5. Manage Listings _'/manage_listings'
+### 5. Manage Listings _'/manage_listings'_ `<ManageListing />`
 * View user's created listings
     * `<ProductsGrid />`
     * `<ProductNode />`
@@ -53,7 +53,7 @@
     * `<CreateForm />`
 * After a user creates a new listing or edits and existing listing, the form is hidden and the product components are shown with the new/edited listing.
 
-### 6. Add to Cart
+### 6. Cart _'/cart'_ `<Cart />`
 * View cart and items in cart
     * `<Cart />`
 * Clicking checkout will hide the cart component and show the checkout form to input shipping and payment details
