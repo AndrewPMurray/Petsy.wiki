@@ -25,7 +25,7 @@
 | pet_type_id     | integer      | not null, foreign key |
 
 * `user_id` references `Users` table
-* `category_id` references `ProductTypes` table
+* `product_type_id` references `ProductTypes` table
 * `pet_type_id` references `PetTypes` table
 
 
