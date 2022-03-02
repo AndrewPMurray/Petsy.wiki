@@ -35,7 +35,7 @@
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
 | title       | string       | not null, unique      |
-| image_url   | string       |                       |
+| url         | string       |                       |
 
 # Images
 
@@ -66,7 +66,7 @@
 | product_id  | integer   | not null, foreign key |
 | created_at  | date      | not null              |
 | updated_at  | date      | not null              |
-| image_url   | string    |                       |
+| url         | string    |                       |
 
 * `product_id` references `Products` table
 * `user_id` references `Users` table
