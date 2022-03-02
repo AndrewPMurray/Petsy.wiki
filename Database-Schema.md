@@ -52,7 +52,7 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| name        | string       | not null, unique      |
+| title        | string       | not null, unique      |
 | icon        | string       |                       |
 
 # Reviews
