@@ -38,6 +38,6 @@
     * `<ProductNode />`
 
 ### 5. Managed Listings _'/manage_listings'
-    * View user's created listings
+* View user's created listings
     * `<ProductsGrid />`
     * `<ProductNode />`
