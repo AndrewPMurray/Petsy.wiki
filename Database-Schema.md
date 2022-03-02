@@ -42,7 +42,7 @@
 | column name | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| product_id  | integer      | not null              |
+| product_id  | integer      | not null, foreign key |
 | url         | string       | not null              |
 
 * `product_id` references `Products` table
