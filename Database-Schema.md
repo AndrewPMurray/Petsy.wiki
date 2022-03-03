@@ -1,4 +1,4 @@
-![Petsy DB](https://user-images.githubusercontent.com/89945390/156268803-afff9c4d-aef9-4717-9466-10fde994474a.png)
+![Petsy DB](https://user-images.githubusercontent.com/89945390/156670003-565e3c5e-7921-4f64-a590-84032ab62ad1.png)
 
 # Users
 
