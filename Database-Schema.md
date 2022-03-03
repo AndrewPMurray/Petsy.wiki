@@ -70,3 +70,16 @@
 
 * `product_id` references `Products` table
 * `user_id` references `Users` table
+
+# Purchases
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, foreign key |
+| product_id  | integer   | not null, foreign key |
+| purchase_date| date     | not null              |
+| quantity    | integer   | not null              |
+
+* `product_id` references `Products` table
+* `user_id` references `Users` table
