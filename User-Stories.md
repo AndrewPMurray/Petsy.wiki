@@ -43,18 +43,32 @@
        - [ ] I can leave a review on a purchased product
 
  ## Cart 
-  * As a logged in user, I would like to be able to create, read, edit, and delete products from my cart
-
+    * As a logged in user:
+     - [ ] I can view the products I have added.
+     - [ ] I can edit the quantity of each product I want to purchase
+     - [ ] I can remove a product from my cart.
+     - [ ] I can click "Checkout" to purchase my items
 
  ## Reviews/Ratings
 ### Create Reviews/Ratings
   * As a registered user, I would like to be able to write a review and give a rating for a purchased product
+     - [ ] I can click a star to give it 1 to 5 rating.
+     - [ ] I can type out a review in a textbox
+     - [ ] I can select an image for my review
+  * As a registered user, I would like to be able to see the reviews I have submitted
+     - [ ] I can see my review at the top of the reviews on the product's page
+     - [ ] I can see my reviews in my Purchases page by each product. 
 
 ### Read Reviews/Ratings
   * All users are able to read reviews and ratings for a specific product
+  * As a registered user, I would like to be able to see the reviews I have submitted
+     - [ ] I can see my review at the top of the reviews on the product's page
+     - [ ] I can see my reviews in my Purchases page by each product. 
 
 ### Update Reviews/Ratings
-  * As a logged in and authorized user, I would like to be able to edit my reviews and ratings
+ * As a registered user, I would like to be able to edit the reviews I have made
+     - [ ] I can click edit in my Purchases page under each review
 
 ### Delete Reviews
   * As a logged in and authorized user, I would like to be able to delete my reviews
+      - [ ] I can click delete in my Purchases page under each review
