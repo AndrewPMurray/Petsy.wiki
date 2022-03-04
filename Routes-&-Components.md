@@ -60,3 +60,10 @@
     * `<CheckoutForm />`
 * Clicking confirm/purchase will show order confirmation
     * `<OrderConfirmation />`
+
+### 6. Purchases _'/users/:userId/purchases'_ `<PurchasesPage />`
+* View purchases page and products user has purchased
+    * `<PurchasesPage />`
+* Edit and delete reviews
+    * `<ReviewEditForm />`
+    * `<ReviewDeleteButton />`
