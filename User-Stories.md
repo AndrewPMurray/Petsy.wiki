@@ -43,7 +43,7 @@
        - [ ] I can leave a review on a purchased product
 
  ## Cart 
-    * As a logged in user:
+  * As a logged in user:
      - [ ] I can view the products I have added.
      - [ ] I can edit the quantity of each product I want to purchase
      - [ ] I can remove a product from my cart.
