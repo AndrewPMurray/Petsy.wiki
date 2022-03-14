@@ -10,23 +10,18 @@
 | hashed_password | string    | not null              |
 
 
-# Products
+# Pins
 
 | column name     | data type    | details               |
 |-----------------|--------------|-----------------------|
 | id              | integer      | not null, primary key |
-| title           | string       | not null              |
-| price           | float        | not null              |
-| details         | text         | not null              |
-| description     | text         | not null              |
-| quantity        | integer      | not null              |
+| title           | string(100)  | not null              |
+| description     | text(500)    |                       |
+| image           | string(800)  | not null              |
+| link            | string(800)  |                       |
 | user_id         | integer      | not null, foreign key |
-| product_type_id | integer      | not null, foreign key |
-| pet_type_id     | integer      | not null, foreign key |
 
 * `user_id` references `Users` table
-* `product_type_id` references `ProductTypes` table
-* `pet_type_id` references `PetTypes` table
 
 
 # ProductTypes
